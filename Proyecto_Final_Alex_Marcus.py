@@ -4,6 +4,7 @@ from tkinter import messagebox, ttk
 from abc import ABC, abstractmethod
 
 # --- 1. LÓGICA DE NEGOCIO (POO - 7 Clases Implementadas)  ---
+## Versión final del proyecto - Alejandro Robles & Marcos Moreno xd## 
 
 class Persona(ABC):
     """Clase abstracta que define la estructura básica de una persona[cite: 36]."""
